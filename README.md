@@ -1,28 +1,46 @@
 <h1 align="center">
-  <img src="https://media1.tenor.com/m/dWqnh5b1wHYAAAAC/boy-kiss.gif" width="4%">
-  Welcome to <a href="https://diinki.me" target="_blank">ker0's</a> github page
-  <img src="https://media1.tenor.com/m/dWqnh5b1wHYAAAAC/boy-kiss.gif" width="4%">
+  <img src="https://media0.giphy.com/media/4RK7EnRhtkat2/giphy.gif" width="5%">
+  Welcome to <a href="https://benpetronis.vercel.app" target="_blank">ker0's</a> github
+  <img src="https://media0.giphy.com/media/4RK7EnRhtkat2/giphy.gif" width="5%">
 </h1>
 
-<br>
-
 <p align="center">
-  My own website is <a href="https://benpetronis.vercel.app" target="_blank">Benas Petronis</a>.
+  <a href="https://benpetronis.vercel.app">benpetronis.vercel.app</a> &nbsp;·&nbsp;
+  <a href="https://gammastudios.xyz">Gamma Studios</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/benaspetronis">LinkedIn</a>
 </p>
 
-<h1> </h1>
-
-<br>
+<h1></h1>
 
 <div align="center">
-  <img src="https://media1.tenor.com/m/yZLiVs5vQIkAAAAd/neko-cat.gif" width="50%"/>
-  <br>
+  <img src="https://media2.giphy.com/media/h1N8JV9p3FqgM/giphy.gif" width="45%"/>
+  &nbsp;
+  <img src="https://media1.giphy.com/media/a6pzK009rlCak/giphy.gif" width="45%"/>
 </div>
 
-<p align="center">
-  ▮ I make lots of different apps. I'm also the founder of <a href="https://gammastudios.xyz" target="_blank">Gamma Studios</a> ▮
-</p>
+<br>
 
 <p align="center">
-  <img src="https://media1.tenor.com/m/zbXx2kuJMIIAAAAd/israel-cat-girl-benjamin-netanyahu.gif" width="10%">
+  I build systems software, security tools, and things that probably shouldn't exist.<br>
+  Rust · C · Python · TypeScript · Linux
+</p>
+
+<h1></h1>
+
+<h3 align="center">things i've made</h3>
+
+<p align="center">
+  <b><a href="https://github.com/bastille-linux">Bastille</a></b> — privacy-hardened USB-bootable Linux · LUKS2 · WireGuard kill-switch · duress PINs · Intel ME stripped<br><br>
+  <b>Kaput</b> — modular pentest terminal · recon · OSINT · network scanning · fuzzing · crypto utilities<br><br>
+  <b>Holdshort</b> — ATC simulator in Rust + React · real airport geometry · A* taxi routing · 12 airports<br><br>
+  <b>Marila</b> — domain-specific language for mathematical documents and animations<br><br>
+  <b>Panorama</b> — 3D globe with live aircraft, ships, satellites, earthquakes, and weather
+</p>
+
+<h1></h1>
+
+<p align="center">
+  <img src="https://media0.giphy.com/media/4RK7EnRhtkat2/giphy.gif" width="3%"/>
+  &nbsp; thanks for visiting &nbsp;
+  <img src="https://media0.giphy.com/media/4RK7EnRhtkat2/giphy.gif" width="3%"/>
 </p>
