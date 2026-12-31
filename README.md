@@ -21,7 +21,7 @@
 <br>
 
 <p align="center">
-  I build systems software, security tools, and things that probably shouldn't exist.<br>
+  I build systems software, security tools, and other thingamabobs<br>
   Rust · C · Python · TypeScript · Linux
 </p>
 
